@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <title>好评插件</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <div class="brand">
+        <img src="icon.svg" alt="" width="34" height="34">
+        <h1>好评插件</h1>
+      </div>
+      <p id="status">正在读取状态...</p>
+
+      <label class="row">
+        <span>自动评价（开始后生效）</span>
+        <input id="enabled" type="checkbox">
+      </label>
+
+      <label class="field">
+        <span>打开下一条间隔（毫秒）</span>
+        <input id="delayMs" type="number" min="800" step="100">
+      </label>
+
+      <label class="field">
+        <span>提交前等待（毫秒）</span>
+        <input id="submitDelayMs" type="number" min="500" step="100">
+      </label>
+
+      <label class="field">
+        <span>提交后关页等待（毫秒）</span>
+        <input id="closeDelayMs" type="number" min="1000" step="100">
+      </label>
+
+      <div class="buttons">
+        <button id="save" class="primary">保存</button>
+        <button id="clear">清记录</button>
+      </div>
+      <button id="runCurrent" class="wide">填当前评价页</button>
+      <footer>
+        <span>作者：子不语 <b id="version"></b></span>
+        <a href="https://www.codeready.cn" target="_blank" rel="noreferrer">www.codeready.cn</a>
+      </footer>
+    </main>
+    <script src="shared.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

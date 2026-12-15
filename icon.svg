@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">好评插件图标</title>
+  <desc id="desc">橙色背景上的评价气泡、星星和完成勾选</desc>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#ff6a00"/>
+  <path d="M24 27h80a10 10 0 0 1 10 10v48a10 10 0 0 1-10 10H61l-22 16 5-16H24a10 10 0 0 1-10-10V37a10 10 0 0 1 10-10Z" fill="#fff"/>
+  <path d="m64 38 6.7 13.5 14.9 2.2-10.8 10.5 2.6 14.8L64 72l-13.4 7 2.6-14.8-10.8-10.5 14.9-2.2L64 38Z" fill="#ffb000"/>
+  <circle cx="96" cy="91" r="22" fill="#087f5b"/>
+  <path d="m85 91 7 7 15-17" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
